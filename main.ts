@@ -8,7 +8,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 // moment too late to use. Genuinely useless, specific, and easy to
 // picture: everyone has stood in exactly that queue.
 const entry =
-  "I can sense which checkout queue will move slowest, but only after I have already joined it.";
+  "I can sense which checkout queue will move slowest, but only after I have already joined it — with a full trolley.";
 
 // Gate guard: single line, file content (entry + newline) within 1..140 chars.
 function checkGate(text: string): void {
